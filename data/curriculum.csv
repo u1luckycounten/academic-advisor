@@ -1,0 +1,15 @@
+course_id,course_name,credits,prerequisites,min_cgpa,difficulty_score,category,tags
+CS101,Introduction to Programming,3,,0.0,2,Core,Programming
+CS102,Data Structures,4,CS101,0.0,3,Core,Programming
+CS201,Algorithms,4,CS102,0.0,4,Core,Theory
+CS301,Database Systems,3,CS102,0.0,3,Core,Database
+CS302,Operating Systems,4,CS201,0.0,4,Core,Systems
+AI401,Artificial Intelligence,3,CS201,7.0,4,Elective,AI
+AI402,Machine Learning,4,AI401,7.5,5,Elective,AI;Data Science
+DS401,Data Mining,3,CS301,7.0,3,Elective,Data Science
+CY401,Cybersecurity Basics,3,CS302,6.5,3,Elective,Cybersecurity
+CY402,Ethical Hacking,3,CY401,7.0,4,Elective,Cybersecurity
+SE401,Software Engineering,3,CS102,0.0,3,Elective,Software
+SE402,Project Management,3,,0.0,2,Elective,Management
+AI403,Deep Learning,4,AI402,8.0,5,Elective,AI
+DS402,Big Data Analytics,4,DS401,7.5,4,Elective,Data Science

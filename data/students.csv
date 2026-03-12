@@ -1,0 +1,5 @@
+student_id,name,cgpa,credits_earned,completed_courses,failed_courses,interests
+S001,Alice Smith,8.2,45,"CS101,CS102,CS201,CS301",,"AI,Data Science"
+S002,Bob Jones,6.8,30,"CS101,CS102",CS301,"Cybersecurity,Software"
+S003,Charlie Brown,9.0,60,"CS101,CS102,CS201,CS301,CS302,AI401",,"AI,Management"
+S004,Diana Prince,7.5,50,"CS101,CS102,CS201,CS301,SE401",,"Data Science,Software"
